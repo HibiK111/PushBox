@@ -1,0 +1,12 @@
+C:\Users\HibiK1\source\repos\PB\bin\Debug\PB.exe.config
+C:\Users\HibiK1\source\repos\PB\bin\Debug\PB.exe
+C:\Users\HibiK1\source\repos\PB\bin\Debug\PB.pdb
+C:\Users\HibiK1\source\repos\PB\obj\Debug\PB.csproj.AssemblyReference.cache
+C:\Users\HibiK1\source\repos\PB\obj\Debug\PB.csproj.CoreCompileInputs.cache
+C:\Users\HibiK1\source\repos\PB\obj\Debug\PB.exe
+C:\Users\HibiK1\source\repos\PB\obj\Debug\PB.pdb
+C:\Users\HibiK1\source\repos\PB\obj\Debug\PB.exe.config
+C:\Users\HibiK1\source\repos\PB\bin\Debug\Newtonsoft.Json.dll
+C:\Users\HibiK1\source\repos\PB\bin\Debug\Newtonsoft.Json.xml
+C:\Users\HibiK1\source\repos\PB\obj\Debug\PB.csproj.Up2Date
+C:\Users\HibiK1\source\repos\PB\bin\Debug\stageinfo.json

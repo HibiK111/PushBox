@@ -1,0 +1,277 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|e:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\stagefolder\\stagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|solutionrelative:stagefolder\\stagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\stagefolder\\stageinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|solutionrelative:stagefolder\\stageinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\stageinfo.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|solutionrelative:stageinfo.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\playerfolder\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|solutionrelative:playerfolder\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\inputcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|solutionrelative:inputcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\renderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|solutionrelative:renderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\playerfolder\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|solutionrelative:playerfolder\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\mapfolder\\gamemap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|solutionrelative:mapfolder\\gamemap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\mapfolder\\mapblock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|solutionrelative:mapfolder\\mapblock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\mapfolder\\mapcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|solutionrelative:mapfolder\\mapcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\mapfolder\\mapelement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|solutionrelative:mapfolder\\mapelement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\apitools.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|solutionrelative:apitools.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\mapfolder\\mapempty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|solutionrelative:mapfolder\\mapempty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\mapfolder\\maptarget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|solutionrelative:mapfolder\\maptarget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\mapfolder\\mapbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83568603-0A5E-4443-879E-098477678B34}|PB.csproj|solutionrelative:mapfolder\\mapbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StageController.cs",
+              "DocumentMoniker": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\StageFolder\\StageController.cs",
+              "RelativeDocumentMoniker": "StageFolder\\StageController.cs",
+              "ToolTip": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\StageFolder\\StageController.cs",
+              "RelativeToolTip": "StageFolder\\StageController.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAuwF4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T07:18:36.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StageInfo.cs",
+              "DocumentMoniker": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\StageFolder\\StageInfo.cs",
+              "RelativeDocumentMoniker": "StageFolder\\StageInfo.cs",
+              "ToolTip": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\StageFolder\\StageInfo.cs",
+              "RelativeToolTip": "StageFolder\\StageInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T07:49:48.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InputController.cs",
+              "DocumentMoniker": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\InputController.cs",
+              "RelativeDocumentMoniker": "InputController.cs",
+              "ToolTip": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\InputController.cs",
+              "RelativeToolTip": "InputController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAYwA0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T05:26:41.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\PlayerFolder\\PlayerController.cs",
+              "RelativeDocumentMoniker": "PlayerFolder\\PlayerController.cs",
+              "ToolTip": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\PlayerFolder\\PlayerController.cs",
+              "RelativeToolTip": "PlayerFolder\\PlayerController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA3wBIAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T06:29:21.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "stageinfo.json",
+              "DocumentMoniker": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\stageinfo.json",
+              "RelativeDocumentMoniker": "stageinfo.json",
+              "ToolTip": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\stageinfo.json",
+              "RelativeToolTip": "stageinfo.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-23T12:11:01.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Renderer.cs",
+              "DocumentMoniker": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\Renderer.cs",
+              "RelativeDocumentMoniker": "Renderer.cs",
+              "ToolTip": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\Renderer.cs",
+              "RelativeToolTip": "Renderer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAADwvxAAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T00:51:47.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwBMAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T08:55:56.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Player.cs",
+              "DocumentMoniker": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\PlayerFolder\\Player.cs",
+              "RelativeDocumentMoniker": "PlayerFolder\\Player.cs",
+              "ToolTip": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\PlayerFolder\\Player.cs",
+              "RelativeToolTip": "PlayerFolder\\Player.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T09:17:01.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MapBlock.cs",
+              "DocumentMoniker": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\MapFolder\\MapBlock.cs",
+              "RelativeDocumentMoniker": "MapFolder\\MapBlock.cs",
+              "ToolTip": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\MapFolder\\MapBlock.cs",
+              "RelativeToolTip": "MapFolder\\MapBlock.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T11:04:33.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GameMap.cs",
+              "DocumentMoniker": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\MapFolder\\GameMap.cs",
+              "RelativeDocumentMoniker": "MapFolder\\GameMap.cs",
+              "ToolTip": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\MapFolder\\GameMap.cs",
+              "RelativeToolTip": "MapFolder\\GameMap.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwAsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T13:15:47.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MapController.cs",
+              "DocumentMoniker": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\MapFolder\\MapController.cs",
+              "RelativeDocumentMoniker": "MapFolder\\MapController.cs",
+              "ToolTip": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\MapFolder\\MapController.cs",
+              "RelativeToolTip": "MapFolder\\MapController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAADwvyMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T06:29:44.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MapElement.cs",
+              "DocumentMoniker": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\MapFolder\\MapElement.cs",
+              "RelativeDocumentMoniker": "MapFolder\\MapElement.cs",
+              "ToolTip": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\MapFolder\\MapElement.cs",
+              "RelativeToolTip": "MapFolder\\MapElement.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T11:00:52.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "APITools.cs",
+              "DocumentMoniker": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\APITools.cs",
+              "RelativeDocumentMoniker": "APITools.cs",
+              "ToolTip": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\APITools.cs",
+              "RelativeToolTip": "APITools.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T06:56:00.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MapEmpty.cs",
+              "DocumentMoniker": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\MapFolder\\MapEmpty.cs",
+              "RelativeDocumentMoniker": "MapFolder\\MapEmpty.cs",
+              "ToolTip": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\MapFolder\\MapEmpty.cs",
+              "RelativeToolTip": "MapFolder\\MapEmpty.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T11:06:21.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MapTarget.cs",
+              "DocumentMoniker": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\MapFolder\\MapTarget.cs",
+              "RelativeDocumentMoniker": "MapFolder\\MapTarget.cs",
+              "ToolTip": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\MapFolder\\MapTarget.cs",
+              "RelativeToolTip": "MapFolder\\MapTarget.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T13:13:44.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MapBox.cs",
+              "DocumentMoniker": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\MapFolder\\MapBox.cs",
+              "RelativeDocumentMoniker": "MapFolder\\MapBox.cs",
+              "ToolTip": "E:\\\u65B0\u5EFA\u6587\u4EF6\u5939 (3)\\MapFolder\\MapBox.cs",
+              "RelativeToolTip": "MapFolder\\MapBox.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T11:38:09.409Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
